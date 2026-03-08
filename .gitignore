@@ -1,0 +1,30 @@
+# Dependencies
+frontend/node_modules/
+backend/vendor/
+
+# Build output
+frontend/dist/
+
+# Portable binaries (local dev only)
+php/
+mysql/
+php.zip
+mysql.zip
+
+# Environment
+backend/.env
+
+# Logs
+*.log
+php_server.log
+vite.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

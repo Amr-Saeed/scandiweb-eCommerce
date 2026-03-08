@@ -1,0 +1,184 @@
+.product-page {
+  padding: 80px 100px;
+  display: flex;
+  gap: 100px;
+}
+
+.product-page-info {
+  min-width: 292px;
+  max-width: 292px;
+}
+
+.product-page-brand {
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  font-size: 30px;
+  color: #1d1f22;
+  margin-bottom: 16px;
+}
+
+.product-page-name {
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+  font-size: 30px;
+  color: #1d1f22;
+  margin-bottom: 43px;
+}
+
+.product-page-attr-group {
+  margin-bottom: 24px;
+}
+
+.product-page-attr-label {
+  font-family: "Roboto Condensed", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: #1d1f22;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.product-page-attr-options {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.product-page-attr-option {
+  min-width: 63px;
+  height: 45px;
+  border: 1px solid #1d1f22;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+  background: #fff;
+  transition: all 0.15s;
+  padding: 0 12px;
+  letter-spacing: 0.05em;
+}
+
+.product-page-attr-option:hover {
+  background: #f0f0f0;
+}
+
+.product-page-attr-option.selected {
+  background: #1d1f22;
+  color: #fff;
+}
+
+.product-page-attr-option.swatch {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  border: 1px solid #a6a6a6;
+  padding: 0;
+}
+
+.product-page-attr-option.swatch.selected {
+  outline: 2px solid #5ece7b;
+  outline-offset: 1px;
+  background: transparent;
+}
+
+.product-page-price-section {
+  margin-top: 36px;
+  margin-bottom: 20px;
+}
+
+.product-page-price-label {
+  font-family: "Roboto Condensed", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: #1d1f22;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.product-page-price-value {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: #1d1f22;
+}
+
+.product-page-add-to-cart {
+  width: 292px;
+  padding: 16px 32px;
+  background: #5ece7b;
+  color: #fff;
+  border: none;
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 20px;
+  letter-spacing: 0.05em;
+}
+
+.product-page-add-to-cart:hover {
+  background: #4cba6a;
+}
+
+.product-page-add-to-cart:disabled {
+  background: #b0b0b0;
+  cursor: not-allowed;
+}
+
+.product-page-description {
+  margin-top: 40px;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1d1f22;
+}
+
+.product-page-description h1,
+.product-page-description h2,
+.product-page-description h3 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  margin: 16px 0 8px;
+}
+
+.product-page-description p {
+  margin: 8px 0;
+}
+
+.product-page-description ul {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+.product-page-description li {
+  margin-bottom: 4px;
+}
+
+.product-page-loading,
+.product-page-error {
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  color: #8d8f9a;
+  text-align: center;
+  padding: 80px 100px;
+}
+
+@media (max-width: 1024px) {
+  .product-page {
+    flex-direction: column;
+    padding: 20px 40px;
+    gap: 40px;
+  }
+
+  .product-page-info {
+    min-width: auto;
+    max-width: none;
+  }
+
+  .product-page-add-to-cart {
+    width: 100%;
+  }
+}

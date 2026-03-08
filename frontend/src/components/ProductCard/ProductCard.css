@@ -1,0 +1,86 @@
+.product-card {
+  position: relative;
+  padding: 16px;
+  cursor: pointer;
+  transition: box-shadow 0.3s;
+}
+
+.product-card:hover {
+  box-shadow: 0px 4px 35px rgba(168, 172, 176, 0.19);
+}
+
+.product-card-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 330px;
+  margin-bottom: 24px;
+}
+
+.product-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-card-image-wrapper.out-of-stock .product-card-image {
+  opacity: 0.5;
+}
+
+.product-card-out-of-stock {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "Raleway", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #8d8f9a;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.product-card-quick-shop {
+  position: absolute;
+  bottom: -20px;
+  right: 16px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #5ece7b;
+  border: none;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 4px 11px rgba(29, 31, 34, 0.1);
+  transition: transform 0.2s;
+}
+
+.product-card:hover .product-card-quick-shop {
+  display: flex;
+}
+
+.product-card-quick-shop svg {
+  width: 24px;
+  height: 24px;
+}
+
+.product-card-name {
+  font-family: "Raleway", sans-serif;
+  font-weight: 300;
+  font-size: 18px;
+  color: #1d1f22;
+  margin-bottom: 4px;
+}
+
+.product-card-price {
+  font-family: "Raleway", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: #1d1f22;
+}
+
+.product-card.out-of-stock .product-card-name,
+.product-card.out-of-stock .product-card-price {
+  color: #8d8f9a;
+}
